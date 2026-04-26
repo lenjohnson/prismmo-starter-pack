@@ -1,4 +1,4 @@
-# PRISM Starter Pack
+# PrismMO Starter Pack
 
 Run PRISM on one piece of programming coursework.
 
