@@ -38,12 +38,24 @@
 
 ## AI-assisted development
 
-> **Guidance.** This is the only section where you describe AI use.
-> Two or three prompts that meaningfully shaped the work. For each:
-> what you asked, what came back, what you kept, what you changed,
-> and why. Include at least one example of AI output you rejected.
-> Quality of reflection beats volume of prompts. Raw transcripts
-> belong in an appendix at most.
+> **Guidance.** This is the short, public-facing summary of your AI use.
+> Pick the two or three prompts that meaningfully shaped the work. For each:
+> what you asked, what came back, what you kept, what you changed, and why.
+> Include at least one example of AI output you rejected. Quality of
+> reflection beats volume of prompts. The fuller prompt history goes in
+> [`AI-LOG.md`](AI-LOG.md), not here. Delete this blockquote when the
+> section is filled in.
+
+Full prompt-by-prompt record: [`AI-LOG.md`](AI-LOG.md).
+
+- **Responsive gallery layout.** Asked for CSS to reflow the image cards to
+  one column on small screens. The model used a 600px breakpoint; I moved it
+  to 768px to match my wireframe and capped the container so the cards do not
+  stretch on wide screens. Kept the grid approach, changed the breakpoint.
+- **Navigation bar (rejected).** Asked for a navbar. The model returned a
+  Bootstrap component built from `<div>` elements. I rejected it to avoid a
+  heavy dependency and non-semantic markup, and wrote my own `<nav>` and
+  `<ul>` that passes the W3C validator.
 
 ## Development and key decisions
 

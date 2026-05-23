@@ -50,7 +50,7 @@ submissions.
 ## Releases
 
 Versioned releases are tagged and attached as a zip. The zip contains
-Markdown sources plus Word and PDF exports.
+Markdown sources only. Word exports will be included in a future version.
 
 Latest: https://github.com/lenjohnson/prismmo-starter-pack/releases/latest
 
